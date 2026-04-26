@@ -102,7 +102,7 @@ Example insights:
 ### 1. Clone Repository
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/arrowarchit/healthcare-data-warehouse.git
 cd healthcare_dwh
 ```
 
